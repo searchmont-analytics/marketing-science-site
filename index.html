@@ -29,10 +29,11 @@
     <a href="#platforms"><span>03</span>Platforms &amp; data quality</a>
     <a href="#game" class="nav-game"><span>04</span>Interactive game</a>
     <a href="#lab"><span>05</span>Observability lab</a>
-    <a href="#projects"><span>06</span>Project dashboards</a>
-    <a href="#leadership"><span>07</span>Leadership</a>
-    <a href="#skills"><span>08</span>Skills &amp; education</a>
-    <a href="#contact"><span>09</span>Contact</a>
+    <a href="#mmm"><span>06</span>MMM case study</a>
+    <a href="#projects"><span>07</span>Project dashboards</a>
+    <a href="#leadership"><span>08</span>Leadership</a>
+    <a href="#skills"><span>09</span>Skills &amp; education</a>
+    <a href="#contact"><span>10</span>Contact</a>
   </nav>
   <div class="side-foot">
     <span class="dot" aria-hidden="true"></span> Searchmont, Ontario<br>
@@ -242,10 +243,58 @@
       </div>
     </section>
 
-    <!-- 06 PROJECTS -->
+    <!-- 06 MMM CASE STUDY -->
+    <section id="mmm">
+      <div class="sec-head">
+        <p class="eyebrow">06 · MMM case study</p>
+        <h2>What an ad dollar returns at a ski hill, once you take the snow out</h2>
+        <p class="sub">A weather-adjusted Bayesian marketing mix model and a Michigan geo-lift experiment for Searchmont, built in Python on real public weather, border-crossing and exchange-rate data. The business figures are synthetic with the answers planted in them, so every method is scored against the truth instead of taken on trust.</p>
+      </div>
+
+      <div class="card dash">
+        <div class="dash-head">
+          <div>
+            <span class="chip">Python · PyMC-Marketing · CausalPy · pandera</span>
+            <h3>Searchmont marketing mix model and Michigan geo-lift test</h3>
+            <p>Snow drives a ski hill's revenue more than advertising does, and the hill advertises hardest when the snow is good. A model that ignores the weather credits the ads with what the snow did. Michigan, Searchmont's second-largest market after local Sault Ste. Marie customers, gets its own segment in the model and the experiment that calibrates it.</p>
+          </div>
+          <div class="dash-links">
+            <a class="btn primary" href="https://github.com/searchmont-analytics/marketing-analytics" target="_blank" rel="noopener">View the project</a>
+            <a class="btn" href="https://github.com/searchmont-analytics/marketing-analytics/blob/main/notebooks/02_causal_geolift_michigan.ipynb" target="_blank" rel="noopener">Geo-lift notebook</a>
+            <a class="btn" href="https://github.com/searchmont-analytics/marketing-analytics/blob/main/notebooks/03_bayesian_mmm_optimization.ipynb" target="_blank" rel="noopener">MMM notebook</a>
+          </div>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>$2.07</b><span>back per extra Meta dollar in Michigan, measured by the geo-lift test (true value $1.87)</span></div>
+          <div class="stat"><b>$1.14</b><span>average MMM error in return per ad dollar, against $11.30 for a naive regression</span></div>
+          <div class="stat"><b>+$851</b><span>a week from re-spreading the same budget with Search held; moving every channel lost $575</span></div>
+        </div>
+      </div>
+
+      <div class="grid g3">
+        <article class="card work">
+          <span class="chip">01 · Data quality</span>
+          <h3>Checks before statistics</h3>
+          <p>Data contracts and a revenue-to-lift-scan reconciliation caught a duplicated invoice, a missing currency, an unknown channel and a broken tracking tag before the model saw them. A weather-aware detector found the broken tag with two false alarms; a rolling z-score missed it and raised 38.</p>
+        </article>
+        <article class="card work">
+          <span class="chip">02 · Incrementality</span>
+          <h3>Michigan geo-lift test</h3>
+          <p>A Bayesian synthetic control built from 11 untouched Michigan markets measured the lift from extra Meta spend in five others: about $18,700 over six weeks against a true $16,800. The same analysis on a year with no campaign found nothing.</p>
+        </article>
+        <article class="card work">
+          <span class="chip">03 · MMM</span>
+          <h3>Calibrated, then put to work</h3>
+          <p>The test corrected the model's view of the next Michigan Meta dollar, from $4,600 a week of lift to $3,300 against a true $2,900. Letting the optimiser move Search, which the model cannot separate from demand, lost money; holding it until tested earned more.</p>
+        </article>
+      </div>
+      <p class="fine">All revenue, spend and visitor figures in this case study are synthetic and are not Searchmont Resort's data. The project is independent and not affiliated with the resort.</p>
+    </section>
+
+    <!-- 07 PROJECTS -->
     <section id="projects">
       <div class="sec-head">
-        <p class="eyebrow">06 · Project dashboards</p>
+        <p class="eyebrow">07 · Project dashboards</p>
         <h2>Analytics I built for my own community</h2>
         <p class="sub">Two open-data projects for the Searchmont fire response area, built in Python and JavaScript. The figures below are real results from the 2024 run.</p>
       </div>
@@ -462,10 +511,10 @@
       </div>
     </section>
 
-    <!-- 07 LEADERSHIP -->
+    <!-- 08 LEADERSHIP -->
     <section id="leadership">
       <div class="sec-head">
-        <p class="eyebrow">07 · Leadership</p>
+        <p class="eyebrow">08 · Leadership</p>
         <h2>Leading people, at work and in the community</h2>
         <p class="sub">My people leadership ran alongside my OLG career for three decades. Hover or tap a bar for detail.</p>
       </div>
@@ -522,10 +571,10 @@
       <p class="more">More on the fire service work: <a href="https://travis-mccormack-emergency-service.com/" target="_blank" rel="noopener">travis-mccormack-emergency-service.com</a></p>
     </section>
 
-    <!-- 08 SKILLS -->
+    <!-- 09 SKILLS -->
     <section id="skills">
       <div class="sec-head">
-        <p class="eyebrow">08 · Skills &amp; education</p>
+        <p class="eyebrow">09 · Skills &amp; education</p>
         <h2>Tools, methods and training</h2>
       </div>
       <div class="filters">
@@ -573,10 +622,10 @@
       </div>
     </section>
 
-    <!-- 09 CONTACT -->
+    <!-- 10 CONTACT -->
     <section id="contact">
       <div class="sec-head">
-        <p class="eyebrow">09 · Contact</p>
+        <p class="eyebrow">10 · Contact</p>
         <h2>Let's talk about the role</h2>
         <p class="sub">Choose what you need and I'll reply directly. References are available on request.</p>
       </div>
@@ -613,7 +662,7 @@
 </div>
 
 <div class="tip" id="tip" role="tooltip" hidden></div>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7ad015eac36449c68d153866f3f50313"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

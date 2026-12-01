@@ -88,21 +88,26 @@
     rfp: ['OLG', 'Worked through two major RFPs with procurement partners: drafted RFP questions, and analyzed and scored proposals.'],
     ibmdev: ['OLG', 'Worked with IBM\'s developer on our cloud connector.'],
     feed: ['OLG', 'A broken feed or a dropped batch can look exactly like a drop in sales to a model. My checks catch it first, before it reaches a report or a model.'],
-    gap: ['Next', 'My modelling so far has been in data observability rather than media. I am building marketing science examples in this portfolio to close that gap quickly.']
+    mmm: ['Projects', 'Searchmont MMM: a weather-adjusted Bayesian marketing mix model in PyMC-Marketing across three customer markets, with adstock, saturation, and real weather, holiday, border and exchange-rate controls. Scored against planted truth, its average error is $1.14 per ad dollar against $11.30 for a naive regression.'],
+    geolift: ['Projects', 'Michigan geo-lift test: a Bayesian synthetic control in CausalPy across 16 Michigan markets measured $2.07 back per extra Meta dollar (true value $1.87), with a placebo test and a minimum detectable effect for sizing the next test.'],
+    calib: ['Projects', 'Calibrated the MMM with the geo-lift result, and showed what one experiment fixes (the return on the next dollar) and what it does not (the average return across all spend levels).'],
+    mmmdq: ['Projects', 'In the Searchmont MMM pipeline, pandera data contracts and a revenue-to-lift-scan reconciliation caught four planted defects before the model saw them; a weather-aware detector found a broken tracking tag that a rolling z-score missed.'],
+    optim: ['Projects', 'Re-spread a media budget from the calibrated MMM and checked it against the truth: moving every channel lost $575 a week, while holding the one the model could not identify (Search) earned $851 a week more.'],
+    gap: ['Next', 'My modelling at OLG has been in data observability rather than media. The Searchmont case study applies MMM and geo-lift testing end to end on synthetic business data; the next step is a real media budget.']
   };
   var FIT = {
     mkt: [
       ['Own and evangelize the measurement framework', 'Own the measurement framework, refining the current construct and evangelizing its activation across the enterprise.', ['strategy', 'model', 'govern', 'learn']],
-      ['MMM and MTA capability with internal and external SMEs', 'Shape required capabilities (i.e. MMM, MTA) with internal and external SMEs to bring the measurement framework to life.', ['baseline', 'rfp', 'ibmdev', 'gap']],
-      ['Incrementality testing and experimentation', 'Conduct effectiveness analyses, including incrementality testing, experimentation, and statistical evaluations across channels and audiences.', ['baseline', 'ml', 'cil']],
-      ['Regression, hypothesis testing and causal methods', 'Apply statistical techniques such as regression analysis, hypothesis testing, and causal measurement methodologies to evaluate marketing impact.', ['math', 'observe', 'segment', 'jhu']],
-      ['Macro performance and actionable insight', 'Analyze macro performance to provide clear, actionable insights to improve effectiveness and growth.', ['video', 'okr', 'atlas']],
+      ['MMM and MTA capability with internal and external SMEs', 'Shape required capabilities (i.e. MMM, MTA) with internal and external SMEs to bring the measurement framework to life.', ['mmm', 'calib', 'baseline', 'rfp', 'ibmdev', 'gap']],
+      ['Incrementality testing and experimentation', 'Conduct effectiveness analyses, including incrementality testing, experimentation, and statistical evaluations across channels and audiences.', ['geolift', 'baseline', 'ml', 'cil']],
+      ['Regression, hypothesis testing and causal methods', 'Apply statistical techniques such as regression analysis, hypothesis testing, and causal measurement methodologies to evaluate marketing impact.', ['math', 'geolift', 'observe', 'segment', 'jhu']],
+      ['Macro performance and actionable insight', 'Analyze macro performance to provide clear, actionable insights to improve effectiveness and growth.', ['optim', 'video', 'okr', 'atlas']],
       ['Reporting dashboards under the framework', 'Oversee the external design and maintenance of reporting dashboards under the aegis of the measurement framework.', ['okr', 'portal', 'lidar']],
       ['Extract, validate and harmonize platform data', 'Extract, transform, validate, and harmonize data from multiple marketing and media platforms.', ['qualtrics', 'lams', 'cameo', 'alteryx']],
-      ['Data quality, discrepancies and automation', 'Monitor data quality, investigate discrepancies, and identify opportunities to automate reporting processes.', ['feed', 'observe', 'framework', 'portal']],
+      ['Data quality, discrepancies and automation', 'Monitor data quality, investigate discrepancies, and identify opportunities to automate reporting processes.', ['feed', 'mmmdq', 'observe', 'framework', 'portal']],
       ['Pipelines and enterprise analytics partners', 'Partner with enterprise analytics teams to support reporting infrastructure, data integrations, and data pipelines.', ['infosphere', 'watsonx', 'lams', 'consult']],
       ['Audience data and identity', 'Strong understanding of digital media measurement, attribution, audience data, conversion tracking, and campaign performance metrics.', ['hub', 'golden', 'aml', 'cameo']],
-      ['Python or R for analysis and automation', 'Experience with Python or R for analysis and automation.', ['framework', 'observe', 'cil', 'jhu']]
+      ['Python or R for analysis and automation', 'Experience with Python or R for analysis and automation.', ['mmm', 'framework', 'observe', 'cil', 'jhu']]
     ]
   };
   var role = 'mkt';
