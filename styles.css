@@ -542,7 +542,7 @@ span[data-lens-text]:not([hidden]) { animation: fadein .5s; }
   .main { margin: 0; }
 }
 
-/* ---------- Ingestion Protocol game banner ---------- */
+/* ---------- Attribution Protocol game banner ---------- */
 .nav a.nav-game, .btn.btn-game { color: #38bdf8; }
 .btn.btn-game { border-color: #38bdf8; }
 :root[data-theme="light"] .nav a.nav-game, :root[data-theme="light"] .btn.btn-game { color: #0369a1; }
@@ -577,7 +577,7 @@ span[data-lens-text]:not([hidden]) { animation: fadein .5s; }
 .game-ad-sound-btn.active { color: #00ff88; border-color: #00ff88; background: rgba(0, 255, 136, 0.12); box-shadow: 0 0 10px rgba(0, 255, 136, 0.25); }
 .game-ad-body { position: relative; z-index: 4; padding: 24px 28px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
 .game-ad-info { max-width: 620px; }
-.game-ad-title { font-family: var(--mono); font-size: 24px; font-weight: 800; letter-spacing: 0.05em; color: #ffffff; margin-bottom: 6px; text-shadow: 0 0 12px rgba(56, 189, 248, 0.4); }
+.game-ad-title { font-family: var(--mono); font-size: 24px; font-weight: 800; letter-spacing: 0.05em; color: #ffffff; margin-bottom: 6px; text-wrap: balance; text-shadow: 0 0 12px rgba(56, 189, 248, 0.4); }
 .game-ad-tagline { font-family: var(--mono); font-size: 13px; color: #ffaa00; margin-bottom: 10px; min-height: 20px; display: flex; align-items: center; transition: opacity 0.2s; }
 .game-ad-desc { font-size: 14.5px; line-height: 1.5; color: #94a3b8; margin: 0; }
 .game-ad-action { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; flex: none; }

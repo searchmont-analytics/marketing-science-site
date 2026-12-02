@@ -491,7 +491,7 @@
   }
 })();
 
-/* ---------- Ingestion Protocol game banner ---------- */
+/* ---------- Attribution Protocol game banner ---------- */
 (function () {
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var card = document.getElementById('portfolioGameAd');
@@ -501,7 +501,7 @@
   var canvas = document.getElementById('portfolioGameCanvas');
   if (canvas && !reduced) {
     var ctx = canvas.getContext('2d');
-    var tokens = ['NULL', 'DIRTY_ROW', 'REGEX_FAIL', 'PII_LEAK', 'SSN_DETECTED', 'SCHEMA_DRIFT', 'MDM_CLASH', '0x00_CORRUPT'];
+    var tokens = ['GEO_LIFT', 'ROAS_TRAP', 'ADSTOCK', 'HILL_K', 'CAUSAL_PY', 'PESO_MIX', 'HDI_95%', 'BASELINE'];
     var drops = [], visible = false, raf = 0, last = 0;
     var resize = function () {
       canvas.width = card.offsetWidth; canvas.height = card.offsetHeight;
@@ -515,7 +515,7 @@
       last = ts;
       ctx.fillStyle = 'rgba(8, 12, 20, 0.2)';
       ctx.fillRect(0, 0, canvas.width, canvas.height);
-      ctx.fillStyle = '#00ff88';
+      ctx.fillStyle = '#38bdf8';
       ctx.font = '10px monospace';
       for (var i = 0; i < drops.length; i++) {
         ctx.fillText(tokens[Math.floor(Math.random() * tokens.length)], i * 90, drops[i]);
@@ -533,11 +533,11 @@
 
   // 2. Cycling alert taglines
   var lines = [
-    '[!] 42 LEGACY MAINFRAMES BURNING',
-    '[!] DIRTY DATA HAS BREACHED THE BUFFER',
-    '[!] CAN YOU DEFEND THE GOLDEN RECORD?',
-    '[!] UNMASKED PII LEAKS DETECTED IN NOTES',
-    '[!] THE AUDITORS ARE AT THE GATES'
+    '[!] PLATFORM ROAS SUMS TO 214% OF ACTUAL SALES',
+    '[!] $70M JACKPOT SPIKE MASQUERADING AS PAID LIFT',
+    '[!] DISPLAY CHANNEL HIT 94% HILL SATURATION',
+    '[!] LAST-CLICK DASHBOARD BLIND TO 3-WK ADSTOCK',
+    '[!] CAN YOU SEPARATE LIFT FROM ILLUSION?'
   ];
   var idx = 0, tag = document.getElementById('gameAdTagline');
   if (tag && !reduced) {
@@ -610,7 +610,7 @@
   function speak() {
     if (!('speechSynthesis' in window)) return;
     window.speechSynthesis.cancel();
-    var utt = new SpeechSynthesisUtterance('Alert. Ingestion Gatekeeper online. Can you stop dirty data from corrupting the lakehouse? Take your post.');
+    var utt = new SpeechSynthesisUtterance('Alert. Budget lock in one quarter. Every channel claims the credit. Can you separate true lift from illusion? Take your seat at the measurement desk.');
     utt.rate = 1.0; utt.pitch = 0.88;
     var voice = window.speechSynthesis.getVoices().filter(function (v) {
       return v.lang.indexOf('en') === 0 && /David|Natural|Google/.test(v.name);
